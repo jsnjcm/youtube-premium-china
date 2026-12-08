@@ -8,7 +8,7 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
-| YouTube Premium 会员月费 CDK | ¥58.00 | 自动发货 | 月卡 CDK，支持去广告与 YouTube Music | [查看 / 购买](https://mchenhub.me/item/378?from=61353) |
+| YouTube Premium 会员月费 CDK | ¥62.00 | 自动发货 | 月卡 CDK，支持去广告与 YouTube Music | [查看 / 购买](https://mchenhub.me/item/378?from=61353) |
 
 > 以上价格与库存以 [官网页面](https://mchenhub.me?from=61353) 实时显示为准。
 
