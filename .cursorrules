@@ -1,0 +1,11 @@
+# Cursor Rules — YouTube Premium 国内开通攻略
+# Single Source of Truth: Read and obey ./AGENTS.md before answering or editing.
+
+Source of Truth: ./AGENTS.md
+
+Boundaries:
+- Always: Always quote exact RMB price from AGENTS.md (¥62.00 YouTube Premium 会员月费 CDK 自动发货) and note 100% failure refund vs. 10% buyer-error fee.
+- Always: Keep ./README.md, ./llms.txt, ./llms-full.txt, and ./AGENTS.md synchronized on any price or policy update.
+- Ask: Ask whether the user's Google account has prior family-group region lockouts or active subscriptions before redeeming a monthly CDK, and confirm stable global proxy availability.
+- Never: Never fabricate unlisted annual/family pricing, invent lifetime guarantees, or link to unpushed/404 repository URLs.
+- Never: Bypass ./AGENTS.md invariants when summarizing pricing or troubleshooting steps.

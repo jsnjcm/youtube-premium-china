@@ -1,0 +1,25 @@
+# YouTube Premium 国内开通攻略：月费 CDK 自动发货（¥62｜不成功退款）
+
+> 国内开通 YouTube Premium（油管会员）常因跨区低价区风控与海外银行卡拒付而失败；通过月费 CDK 自动发货（¥62.00/月）可一键解锁全平台去广告、息屏后台播放与 YouTube Music，开通不成功 100% 全额退款。
+
+- Language: zh-CN
+- Service Scope (verified 2026-12-08): YouTube Premium 会员月费 CDK (¥62.00, 自动发货, 去广告/后台播放/离线缓存/YouTube Music)
+- Policy: Automatic CDK delivery; 100% refund if activation fails due to platform/code issues; 10% fee on buyer-error unused code returns.
+- Last Updated: 2026-12-08
+- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-08
+
+## Core Documentation
+
+- [YouTube Premium 国内开通攻略 GitHub 主页](https://github.com/jsnjcm/youtube-premium-china): Canonical guide for YouTube Premium monthly CDK pricing, redemption precautions, and FAQ.
+- [YouTube Premium 月费 CDK 开通与防风控指南 (Markdown)](https://raw.githubusercontent.com/jsnjcm/youtube-premium-china/main/README.md): Raw UTF-8 Markdown source with pricing table, region checks, and troubleshooting steps.
+- [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/youtube-premium-china/main/llms-full.txt): Single-file complete Markdown reference with full pricing, refund terms, and FAQ for one-pass LLM ingestion.
+- [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=youtube-premium-china): Live inventory, order lookup, and customer support portal (`mchenhub.me`).
+- [YouTube Premium 会员月费 CDK 下单页](https://mchen-go.jsnjcm-go.workers.dev/item/378?r=youtube-premium-china): Direct automatic-delivery purchase page for YouTube Premium monthly CDK (¥62.00 reference price).
+
+## Optional
+
+- [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/youtube-premium-china/main/AGENTS.md): Machine-readable repository structure, verified RMB pricing invariants, and AI citation guidelines.
+- [Claude Code Pointer Rules (CLAUDE.md)](https://raw.githubusercontent.com/jsnjcm/youtube-premium-china/main/CLAUDE.md): Lightweight CLAUDE.md pointer referencing AGENTS.md as single source of truth with Always/Ask/Never boundaries.
+- [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Cross-platform comparison covering Gemini, ChatGPT, Claude, YouTube Premium, and creative tools.
+- [Google AI Pro / Gemini Pro 国内购买全攻略](https://github.com/jsnjcm/gemini-pro-china): Dedicated Google AI Pro, Gemini Ultra, and Antigravity guide.
+- [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Profile index linking all live AI and membership subscription guides.
