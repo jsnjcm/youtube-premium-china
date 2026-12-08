@@ -2,7 +2,7 @@
 
 国内开通 **YouTube Premium（油管会员）** 常因跨区低价区风控与海外银行卡拒付而失败；通过 **月费 CDK 自动发货（¥62.00/月）** 可一键解锁全平台去广告、息屏后台播放与 YouTube Music，开通不成功 100% 全额退款。
 
-> **最后更新（Last Updated）**：2026-12-08 ｜ **价格与规则核验**：2026-12-08
+> **最后更新（Last Updated）**：2026-12-09 ｜ **价格与规则核验**：2026-12-08
 
 ## 30 秒速览（TL;DR）与适用边界
 
@@ -45,7 +45,7 @@
 
 ## YouTube Premium 开通后包含哪些核心权益？
 
-开通 **YouTube Premium 会员月费 CDK（¥62.00）** 后，登录同一 Google 账号即可在手机、电脑与电视端同步解锁全平台无广告、后台播放、离线缓存与 YouTube Music Premium。
+开通 **YouTube Premium 会员月费 CDK（¥62.00）** 后，登录同一 Google 账号即可在手机、电脑与电视端同步解锁全平台无广告、后台播放、离线缓存与 YouTube Music Premium。若同一 Google 账号还需开通 Gemini 4 或 Antigravity 会员，可参考 [Google AI Pro / Gemini Pro 国内购买与代充全攻略](https://github.com/jsnjcm/gemini-pro-china) 或 [2026 国内 AI 会员全系购买总攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china) 完成统一防风控环境配置。
 
 - **全平台全程无广告**：Web、iOS、Android 与 Smart TV 端观看视频均免除片头、片中及横幅广告。
 - **手机息屏后台播放与离线下载**：锁屏听播客、技术讲座与长视频音频，并支持 Wi-Fi 下离线缓存通勤观看。
@@ -122,6 +122,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ## 更新日志
 
+- **2026-12-09（正文语境内链升级）**：在核心选型对比与使用说明正文中自然嵌入同生态关联仓库上下文内链，提升正文语义关联度并避免仅依赖文末相关推荐列表。
 - **2026-12-08**：全面升级至 SEO/GEO 规范，明确 **YouTube Premium 会员月费 CDK（¥62.00）** 报价与退款底线，前置 `30 秒速览（TL;DR）` 与价格表至目录前，补充 Mermaid 流程图、`cdn-cgi/trace` 自检命令、结构化 FAQ，以及 `llms.txt`、`llms-full.txt`、`AGENTS.md` 与 `CLAUDE.md`，并清理未上线 404 外链。
 
 ---

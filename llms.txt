@@ -5,7 +5,7 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-08): YouTube Premium 会员月费 CDK (¥62.00, 自动发货, 去广告/后台播放/离线缓存/YouTube Music)
 - Policy: Automatic CDK delivery; 100% refund if activation fails due to platform/code issues; 10% fee on buyer-error unused code returns.
-- Last Updated: 2026-12-08
+- Last Updated: 2026-12-09
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-08
 
 ## Core Documentation
