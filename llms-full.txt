@@ -73,6 +73,16 @@ Google 对 YouTube 付费会员的地区归属与支付 IP 一致性校验较严
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 ```
 
+<a id="compatibility"></a>
+## YouTube Premium CDK 支持哪些设备端与兑换网络环境？兼容矩阵
+
+使用 **YouTube Premium 会员月费 CDK（¥62.00）** 兑换后，权益随 Google 账号全端同步；兑换与日常使用需满足以下平台与地区条件：
+
+| 适用产品 / 档位 | 支持平台与客户端 | 推荐网络与账号环境 | 核心兼容与质保说明 |
+| --- | --- | --- | --- |
+| YouTube Premium 会员月费 CDK（¥62.00） | Web 桌面端、iOS / Android App、Smart TV 电视端（去广告 / 息屏后台 / 离线缓存） | 匹配 CDK 适用地区的独享静态全局代理 + 独立 Chrome Profile | 兑换前确认账号无在途订阅且未触发家庭组 12 个月冷却 |
+| YouTube Music Premium 联动权益 | iOS / Android YouTube Music App 与网页端完整曲库 | 日常使用固定主力地区节点，避免短时多设备频繁跨区切换 | 平台或卡密自身原因兑换失败 100% 原路全额退款 |
+
 <a id="faq"></a>
 ## 常见问题与报错排查（FAQ）
 
@@ -113,6 +123,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 <a id="changelog"></a>
 ## 更新日志
 
+- **2026-12-10（头部索引闭环与兼容矩阵）**：在页头补充 `llms.txt`、`llms-full.txt`、`AGENTS.md` 与官网商城直达导航，并新增平台、客户端与代理网络环境兼容矩阵（`#compatibility`）及目录锚点。
 - **2026-12-10**：为高频中英双语核心章节补充稳定 ASCII `<a id="..."></a>` 锚点（`#tldr`、`#pricing`、`#toc`、`#faq`、`#related`、`#changelog`），提升外部深度链接与 AI 引用稳定性。
 - **2026-12-10（多源时间戳对齐与目录锚点校验）**：完成 `README.md`、`llms.txt`、`llms-full.txt` 与 `AGENTS.md` 核验时间戳同步至 `2026-12-10`，并通过离线 GitHub-slugger 校验全部 `## 目录` 锚点零断链。
 - **2026-12-10（正文语境内链升级）**：在核心选型对比与使用说明正文中自然嵌入同生态关联仓库上下文内链，提升正文语义关联度并避免仅依赖文末相关推荐列表。
