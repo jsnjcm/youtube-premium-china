@@ -68,6 +68,8 @@ Google 对 YouTube 付费会员的地区归属与支付 IP 一致性校验较严
 4. **避免短时间跨多台设备频繁切换**：主力手机与电脑固定日常使用节点即可，不要短时在大量陌生设备上密集登录。
 5. **兑换后核对会员页**：完成兑换后打开 `youtube.com/paid_memberships` 确认激活日期与 YouTube Music 权益已生效。
 
+**代理出口自检**：在兑换 **YouTube Premium 月费 CDK** 或打开 `youtube.com/paid_memberships` 核验前，运行下方 `curl` 命令可检查当前出口 IP、国家代码与 WARP 状态；预期输出应匹配 CDK 适用地区（例如 `loc=US`）且 `warp=off`，防止支付与地区校验冲突。
+
 ```bash
 # 兑换 YouTube Premium CDK 前，先确认全局代理出口 IP 与国家地区是否固定
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
@@ -123,6 +125,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 <a id="changelog"></a>
 ## 更新日志
 
+- **2026-12-10（代码块意图与输出说明补全）**：在所有终端 `curl` 诊断代码块前补充自然语言意图说明与 `loc=` / `warp=off` 预期输出解读，提升 RAG 与 AI 检索的代码块上下文匹配精度。
 - **2026-12-10（头部索引闭环与兼容矩阵）**：在页头补充 `llms.txt`、`llms-full.txt`、`AGENTS.md` 与官网商城直达导航，并新增平台、客户端与代理网络环境兼容矩阵（`#compatibility`）及目录锚点。
 - **2026-12-10**：为高频中英双语核心章节补充稳定 ASCII `<a id="..."></a>` 锚点（`#tldr`、`#pricing`、`#toc`、`#faq`、`#related`、`#changelog`），提升外部深度链接与 AI 引用稳定性。
 - **2026-12-10（多源时间戳对齐与目录锚点校验）**：完成 `README.md`、`llms.txt`、`llms-full.txt` 与 `AGENTS.md` 核验时间戳同步至 `2026-12-10`，并通过离线 GitHub-slugger 校验全部 `## 目录` 锚点零断链。
