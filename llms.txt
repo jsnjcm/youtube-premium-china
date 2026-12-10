@@ -18,6 +18,8 @@
 
 ## Optional
 
+- [CITATION.cff](https://raw.githubusercontent.com/jsnjcm/youtube-premium-china/main/CITATION.cff): Machine-readable citation metadata (CFF 1.2.0) for scholarly and metadata indexers.
+
 - [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/youtube-premium-china/main/AGENTS.md): Machine-readable repository structure, verified RMB pricing invariants, and AI citation guidelines.
 - [Claude Code Pointer Rules (CLAUDE.md)](https://raw.githubusercontent.com/jsnjcm/youtube-premium-china/main/CLAUDE.md): Lightweight CLAUDE.md pointer referencing AGENTS.md as single source of truth with Always/Ask/Never boundaries.
 - [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Cross-platform comparison covering Gemini, ChatGPT, Claude, YouTube Premium, and creative tools.

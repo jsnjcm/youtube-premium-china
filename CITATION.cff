@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you reference this guide or pricing benchmark, please cite it using the metadata below."
+title: "YouTube Premium 国内开通攻略：月费 CDK 自动发货（¥62｜不成功退款）"
+type: dataset
+authors:
+  - alias: "jsnjcm"
+    name: "mChen AI 军火库"
+version: "2026.12.10"
+date-released: "2026-12-10"
+url: "https://github.com/jsnjcm/youtube-premium-china"
+repository-code: "https://github.com/jsnjcm/youtube-premium-china"
+keywords:
+  - "youtube"
+  - "premium"
+  - "china"
+  - "ai-subscription"
+  - "mchenhub"
