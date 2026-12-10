@@ -3,6 +3,7 @@
 国内开通 **YouTube Premium（油管会员）** 常因跨区低价区风控与海外银行卡拒付而失败；通过 **月费 CDK 自动发货（¥62.00/月）** 可一键解锁全平台去广告、息屏后台播放与 YouTube Music，开通不成功 100% 全额退款。
 
 > **最后更新（Last Updated）**：2026-12-10 ｜ **价格与规则核验**：2026-12-10
+> **AI 索引与官网直达（Agent & Portal）**：[llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=youtube-premium-china)
 
 <a id="tldr"></a>
 ## 30 秒速览（TL;DR）与适用边界
