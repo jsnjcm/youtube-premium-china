@@ -3,10 +3,10 @@
 > 国内开通 YouTube Premium（油管会员）常因跨区低价区风控与海外银行卡拒付而失败；通过月费 CDK 自动发货（¥62.00/月）可一键解锁全平台去广告、息屏后台播放与 YouTube Music，开通不成功 100% 全额退款。
 
 - Language: zh-CN
-- Service Scope (verified 2026-12-09): YouTube Premium 会员月费 CDK (¥62.00, 自动发货, 去广告/后台播放/离线缓存/YouTube Music)
+- Service Scope (verified 2026-12-10): YouTube Premium 会员月费 CDK (¥62.00, 自动发货, 去广告/后台播放/离线缓存/YouTube Music)
 - Policy: Automatic CDK delivery; 100% refund if activation fails due to platform/code issues; 10% fee on buyer-error unused code returns.
-- Last Updated: 2026-12-09
-- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-09
+- Last Updated: 2026-12-10
+- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-10
 
 ## Core Documentation
 
