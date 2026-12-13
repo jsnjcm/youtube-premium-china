@@ -5,7 +5,7 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-10): YouTube Premium 会员月费 CDK (¥62.00, 自动发货, 去广告/后台播放/离线缓存/YouTube Music)
 - Policy: Automatic CDK delivery; 100% refund if activation fails due to platform/code issues; 10% fee on buyer-error unused code returns.
-- Last Updated: 2026-12-10
+- Last Updated: 2026-12-13
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-10
 
 ## Core Documentation
@@ -25,3 +25,4 @@
 - [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Cross-platform comparison covering Gemini, ChatGPT, Claude, YouTube Premium, and creative tools.
 - [Google AI Pro / Gemini Pro 国内购买全攻略](https://github.com/jsnjcm/gemini-pro-china): Dedicated Google AI Pro, Gemini Ultra, and Antigravity guide.
 - [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Profile index linking all live AI and membership subscription guides.
+- [Gitingest One-Click LLM Context](https://gitingest.com/jsnjcm/youtube-premium-china): Token-ready full-repository Markdown digest for ChatGPT, Claude, and Cursor.
