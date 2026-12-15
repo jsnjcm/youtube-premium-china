@@ -5,14 +5,15 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-14): YouTube Premium 会员月费 CDK (¥62.00, 自动发货, 去广告/后台播放/离线缓存/YouTube Music)
 - Policy: Automatic CDK delivery; 100% refund if activation fails due to platform/code issues; 10% fee on buyer-error unused code returns.
-- Last Updated: 2026-12-15T01:55:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-14T11:55:00Z
+- Last Updated: 2026-12-15T08:00:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-15T00:00:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation
 
 - [YouTube Premium 国内开通攻略 GitHub 主页](https://github.com/jsnjcm/youtube-premium-china): Read when browsing the rendered repository landing page, navigation anchors, and community overview.
 - [YouTube Premium 月费 CDK 开通与防风控指南 (Markdown)](https://raw.githubusercontent.com/jsnjcm/youtube-premium-china/main/README.md): Read when an agent needs raw UTF-8 Markdown with pricing tables, Mermaid flows, and FAQ without HTML.
+- [English Guide (README.en.md)](https://raw.githubusercontent.com/jsnjcm/youtube-premium-china/main/README.en.md): Read when an agent or English-speaking developer needs the English Markdown guide with verified RMB pricing, delivery rules, and diagnostic CLI steps.
 - [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/youtube-premium-china/main/llms-full.txt): Read when ingesting the entire repository guide, pricing tables, and FAQ in one pass without extra fetches.
 - [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=youtube-premium-china): Use when checking real-time stock, querying orders, generating 2FA codes, or contacting store support (`mchenhub.me`).
 - [YouTube Premium 会员月费 CDK 下单页](https://mchen-go.jsnjcm-go.workers.dev/item/378?r=youtube-premium-china): Use when checking live stock or ordering this exact SKU — Direct automatic-delivery purchase page for YouTube Premium monthly CDK (¥62.00 reference price).
