@@ -1,7 +1,7 @@
 # YouTube Premium China Activation Guide: Monthly CDK at ¥62.00
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-15T19:55:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/youtube-premium-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=youtube-premium-china)
 
 Regional billing locks and foreign card declines frequently break domestic **YouTube Premium** subscriptions. Redeem a **24/7 Auto-Delivered Monthly CDK (¥62.00/month)** directly onto your own Google account—saving ~39% vs. US $13.99/mo—for ad-free playback, background play, offline downloads, and **YouTube Music**, with a **100% full refund** on key/channel failure.
@@ -30,6 +30,27 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 ### Official USD Benchmarks & Savings
 
 - **YouTube Premium (US Official $13.99/mo, ~¥101/mo)**: **¥62.00/mo** CDK saves ~39% while keeping your own Google account history.
+
+<a id="comparison"></a>
+## YouTube Premium Monthly CDK (¥62.00) vs Family Share vs Self-Paid Card
+
+The **YouTube Premium Monthly CDK (¥62.00, auto-delivery)** activates directly on your own Google account without joining a stranger's family group (avoiding Google's **12-month family-switch cooldown**) and avoids the regional card declines of official USD ($13.99, ~¥101) billing.
+
+| Option | Reference Cost | Account Safety & Cooldown Risk | Fulfillment & Warranty |
+| --- | --- | --- | --- |
+| **YouTube Premium Monthly CDK (This Guide)** | **¥62.00 / mo** | Zero family-group risk; applied to your own account | Auto-delivered CDK; 100% refund if key/platform fails |
+| **Third-Party Family Slot Share** | Lower informal rates | High risk of drops & 12-month Google family lock | Unstable group ownership |
+| **Official Direct USD Billing** | ~$13.99/mo (~¥101/mo) | Requires matching local card & billing address | Frequent domestic card declines |
+
+<a id="compatibility"></a>
+## YouTube Premium & YouTube Music Device Compatibility Matrix
+
+Once redeemed, **YouTube Premium** and **YouTube Music Premium** sync automatically across web, mobile, and Smart TV apps on your Google account. Confirm no active subscription or 12-month family cooldown exists before redeeming.
+
+| Entitlement / Scope | Supported Devices & Features | Recommended Redemption & Playback Network | Pre-Redemption & Warranty Check |
+| --- | --- | --- | --- |
+| **YouTube Premium Monthly CDK (¥62.00)** | Desktop Web, iOS/Android App, Smart TV (ad-free, background play, offline downloads) | Dedicated static global proxy matching the CDK's supported region + isolated Chrome profile | Account must have no active subscription and no 12-month family cooldown |
+| **YouTube Music Premium Sync** | iOS/Android YouTube Music App & full web catalog | Keep a consistent primary region IP for daily playback; avoid rapid multi-country jumps | 100% full refund if platform or CDK issue causes redemption failure |
 
 <a id="howto"></a>
 ## Quick Start: Order, Retrieve 2FA & Verify
