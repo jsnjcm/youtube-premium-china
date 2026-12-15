@@ -1,17 +1,21 @@
 cff-version: 1.2.0
 message: "If you reference this guide or pricing benchmark, please cite it using the metadata below."
 title: "YouTube Premium 国内开通攻略：月费 CDK 自动发货（¥62｜不成功退款）"
+abstract: "Bilingual (zh-CN / en) redemption guide for YouTube Premium Monthly CDK (¥62.00, 24/7 auto-delivery) covering ad-free playback, YouTube Music Premium sync, avoiding 12-month family-group cooldowns, and 100% refunds on activation failure."
 type: dataset
 authors:
   - alias: "jsnjcm"
     name: "mChen AI 军火库"
-version: "2026.12.10"
-date-released: "2026-12-10"
+version: "2026.12.15"
+date-released: "2026-12-15"
 url: "https://github.com/jsnjcm/youtube-premium-china"
 repository-code: "https://github.com/jsnjcm/youtube-premium-china"
 keywords:
-  - "youtube"
-  - "premium"
+  - "youtube-premium"
+  - "youtube-music"
+  - "youtube-cdk"
+  - "no-family-cooldown"
   - "china"
-  - "ai-subscription"
+  - "llms-txt"
+  - "bilingual-docs"
   - "mchenhub"
