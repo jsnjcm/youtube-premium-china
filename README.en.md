@@ -1,8 +1,8 @@
 # YouTube Premium China Activation Guide: Monthly CDK at ¥62.00
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
-> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [Gitingest](https://gitingest.com/jsnjcm/youtube-premium-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=youtube-premium-china)
+> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/youtube-premium-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=youtube-premium-china)
 
 Regional billing locks and foreign card declines frequently break domestic **YouTube Premium** subscriptions. Redeem a **24/7 Auto-Delivered Monthly CDK (¥62.00/month)** directly onto your own Google account—saving ~39% vs. US $13.99/mo—for ad-free playback, background play, offline downloads, and **YouTube Music**, with a **100% full refund** on key/channel failure.
 
@@ -52,20 +52,20 @@ Ensure your Google Payments profile and proxy exit match the CDK instructions be
 <a id="related"></a>
 ## Related Repositories
 
-- [jsnjcm](https://github.com/jsnjcm/jsnjcm)
-- [gemini-chatgpt-claude-china](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
-- [gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china)
-- [claude-pro-china](https://github.com/jsnjcm/claude-pro-china)
-- [chatgpt-plus-pro-codex-china](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
-- [heygen-pro-china](https://github.com/jsnjcm/heygen-pro-china)
-- [muse-ai-account](https://github.com/jsnjcm/muse-ai-account)
+- [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
+- [2026 All-in-One Overseas AI Membership Comparison Guide (Gemini / ChatGPT / Claude / Cursor)](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
+- [Google AI Pro / Gemini Pro China Pricing & Anti-Ban Guide (¥22.90–¥661)](https://github.com/jsnjcm/gemini-pro-china)
+- [Claude Pro Official Top-Up & Claude MAX 5x/20x iOS CDK Guide (¥136 / ¥786)](https://github.com/jsnjcm/claude-pro-china)
+- [ChatGPT Plus, Pro $200 & Codex Credits China Guide (¥39–¥3,066)](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
+- [HeyGen Pro 1-Month AI Avatar Video Membership Guide (¥214.50)](https://github.com/jsnjcm/heygen-pro-china)
+- [Muse AI Dedicated Account (10/300B Quota) Purchase Guide (¥12.00)](https://github.com/jsnjcm/muse-ai-account)
 
 <a id="sources"></a>
 ## Official Verification Sources
 
-- **YouTube Premium 官方订阅与会员状态**：[YouTube Premium 官方页（youtube.com/premium）](https://www.youtube.com/premium) ｜ [YouTube 付费会员管理（youtube.com/paid_memberships）](https://www.youtube.com/paid_memberships)
-- **Google 官方支持与账单管理**：[YouTube 官方帮助中心（support.google.com/youtube）](https://support.google.com/youtube) ｜ [Google Payments 账单中心（payments.google.com）](https://payments.google.com/)
-- **实时库存、自助查单与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=youtube-premium-china) ｜ [llms.txt](./llms.txt) ｜ [AGENTS.md](./AGENTS.md)
+- **YouTube Premium Official Subscription**: [YouTube Premium (youtube.com/premium)](https://www.youtube.com/premium) | [Paid Memberships (youtube.com/paid_memberships)](https://www.youtube.com/paid_memberships)
+- **Google Support & Billing**: [YouTube Help Center (support.google.com/youtube)](https://support.google.com/youtube) | [Google Payments (payments.google.com)](https://payments.google.com/)
+- **Live Stock, Order Lookup & Machine-Readable Index**: [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=youtube-premium-china) | [Primary Chinese Guide (README.md)](./README.md) | [llms.txt](./llms.txt) | [llms-full.txt](./llms-full.txt) | [AGENTS.md](./AGENTS.md) | [CLAUDE.md](./CLAUDE.md) | [CITATION.cff](./CITATION.cff)
 
 ---
 > Disclaimer: This repository provides independent pricing documentation and technical setup guidance and is not affiliated with OpenAI, Anthropic, Google, xAI, Cursor, HeyGen, Muse AI, or YouTube.
