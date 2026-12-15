@@ -25,7 +25,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 | Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
 | --- | --- | --- | --- | --- |
-| YouTube Premium Monthly CDK | **¥62.00** | Auto-Delivery | Monthly CDK; ad-free, background play & YouTube Music; 100% refund on activation failure | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/378?r=youtube-premium-china) |
+| YouTube Premium Monthly CDK | **¥62.00** | Auto-Delivery | Monthly CDK; ad-free, background play & YouTube Music; 100% refund on activation failure | [Order YouTube Premium Monthly CDK](https://mchen-go.jsnjcm-go.workers.dev/item/378?r=youtube-premium-china) |
 
 ### Official USD Benchmarks & Savings
 
