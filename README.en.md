@@ -31,6 +31,7 @@ Verified on 2026-12-16 on mchenhub.me, the YouTube Premium Monthly CDK (`item/37
 | --- | --- | --- | --- | --- |
 | YouTube Premium Monthly CDK | **¥62.00** | Auto-Delivery | Monthly CDK; ad-free, background play & YouTube Music; 100% refund on activation failure | [Order YouTube Premium Monthly CDK](https://mchen-go.jsnjcm-go.workers.dev/item/378?r=youtube-premium-china) |
 
+<a id="official-benchmarks"></a>
 ### Official USD Benchmarks & Savings
 
 Benchmarked on 2026-12-16 against YouTube Premium's US individual rate of $13.99/month (~¥101/mo), the ¥62.00/month CDK saves ~39% (~¥39/mo) while activating directly on your personal Google account via Alipay or WeChat without foreign-card declines, virtual-card blocks, or cross-region Google payment freezes.
@@ -72,10 +73,12 @@ Redeeming the ¥62.00 YouTube Premium Monthly CDK takes three verified steps as 
 
 Verified on 2026-12-16, these two answers confirm personal Google-account ownership for the ¥62.00 Monthly CDK (~39% savings vs. $13.99/mo ~¥101) and clarify region-matching steps plus the 100% CDK-failure refund versus 10% unused buyer-return rules on `mchenhub.me` Alipay and WeChat orders.
 
+<a id="faq-personal-google-account"></a>
 ### Does the ¥62.00 CDK apply to my own Google account?
 
 Yes—verified on 2026-12-16, the ¥62.00 Monthly CDK (`item/378`) activates directly on your personal Google account rather than a shared family slot, unlocking ad-free video, background mobile playback, offline downloads, and YouTube Music access while avoiding 12-month family-group switching cooldowns completely.
 
+<a id="faq-region-mismatch"></a>
 ### What if CDK redemption fails due to region mismatch?
 
 Verified on 2026-12-16, ensure your Google Payments profile and `cdn-cgi/trace` proxy exit match the CDK's supported country (`warp=off`) before redeeming. Platform or CDK failures receive a 100% full refund with zero deductions; unused buyer-error CDK returns incur a 10% fee.

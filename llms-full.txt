@@ -48,6 +48,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 > 以上价格与库存以 [mChen AI 军火库官网实时库存与价格页](https://mchen-go.jsnjcm-go.workers.dev/?r=youtube-premium-china) 实时显示为准。
 
+<a id="official-benchmarks"></a>
 ### 官方定价基准与参考来源
 
 对照 [YouTube Premium 官方订阅页（youtube.com/premium）](https://www.youtube.com/premium) 于 **2026-12-16** 核验的美区 $13.99/月标准（约 ¥101/月），**¥62.00 CDK** 节省约 **39%**：
@@ -81,6 +82,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 - **附赠 YouTube Music Premium**：免广告畅听官方完整曲库与 MV，支持独立音视频切换与后台听歌。
 - **同号叠加 Gemini / AI 生态**：同一 Google 账号若需叠加 Gemini 4 或 Antigravity 会员，可参考 [Google AI Pro / Gemini Pro 国内购买与代充全攻略](https://github.com/jsnjcm/gemini-pro-china) 或 [2026 国内 AI 会员全系购买总攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china)。
 
+<a id="vs-official-billing"></a>
 ### YouTube Premium 月费 CDK（¥62.00）vs 美区官方 $13.99/月直购怎么选？
 
 国内用户没有海外信用卡或不想因跨区土耳其/阿根廷合租被封号锁家庭组时，选 **YouTube Premium 会员月费 CDK（¥62.00，自动发货）** 可较美区官方 **$13.99/月（约 ¥101/月）** 节省约 **39%** 并直充个人主号；已有美区实体信用卡的用户才适合官方自绑自动续费。
@@ -104,6 +106,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 - **11 位以上防扫单联系方式**：游客下单请务必填写 **11 位以上本人手机号或强查询口令**，切勿使用简单数字以防卡密被撞库盗用。
 - **到手即兑换与核验**：拿到 CDK 后请尽快在目标账号完成兑换，并在 `youtube.com/paid_memberships` 核对到期日与会员状态。
 
+<a id="howto-steps"></a>
 ### YouTube Premium 月费 CDK 下单与兑换三步流程
 
 兑换 **YouTube Premium 月费 CDK（¥62.00）** 按「核验地区匹配全局代理与账号无家庭组冷却 → 填写 11 位以上手机号下单提卡 → 完成兑换并打开 youtube.com/paid_memberships 核验权益」三步完成。
@@ -155,14 +158,17 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 > **核心定义与排查结论**：YouTube Premium 会员月费 CDK（¥62.00，自动发货）用于免外币卡开通去广告、后台播放与 YouTube Music；兑换提示地区不匹配时，先检查 Google 账号当前付款资料地区并用 `cloudflare.com/cdn-cgi/trace` 核对全局代理出口，因卡密或平台原因无法开通 100% 全额退款。
 
+<a id="faq-country-mismatch"></a>
 ### 提示 "This offer is not available" 或 "The country doesn't match" 怎么办？
 
 兑换 YouTube Premium CDK 时出现 `"This offer is not available"` 或 `"The country doesn't match"`，通常表示代理出口国家与 Google 账号付款资料地区或 CDK 适用区域不一致。请先开启匹配地区的全局静态代理，并在 `pay.google.com` 确认无冲突的旧地区付款资料后再重试。
 
+<a id="faq-cdk-failure-refund"></a>
 ### YouTube Premium CDK 兑换失败或未收到卡密怎么办？
 
 自动发货订单可在 [mChen AI 军火库订单查询入口](https://mchen-go.jsnjcm-go.workers.dev/?r=youtube-premium-china) 输入下单时填写的 11 位以上手机号提取卡密；若核对账号与网络地区无误后仍提示卡密无效或兑换失败，保留截图联系在线客服核实即可 **100% 原路全额退款**。
 
+<a id="faq-prior-trial-family"></a>
 ### 账号以前开过其他地区试用或家庭组还能兑换月费 CDK 吗？
 
 若 Google 账号此前加入过未退出的家庭组、或过去 12 个月内高频切换过家庭组地区，可能会触发 Google 家庭组/跨区冷却限制。下单前请先确认账号处于无在途订阅且无家庭组锁定状态，或在商品详情页查看具体账号前置要求。
