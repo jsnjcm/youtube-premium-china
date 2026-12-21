@@ -106,7 +106,7 @@ Companion `jsnjcm/*` guides (full benchmarks in [`docs/pricing-comparison.md`](.
 
 - [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
 - [2026 All-in-One Overseas AI Membership Comparison Guide (Gemini / ChatGPT / Claude / Cursor)](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
-- [Google AI Pro / Gemini Pro China Pricing & Anti-Ban Guide (¥22.90–¥651)](https://github.com/jsnjcm/gemini-pro-china)
+- [Google AI Pro / Gemini Pro China Pricing & Anti-Ban Guide (¥22.90–¥656)](https://github.com/jsnjcm/gemini-pro-china)
 - [Claude Pro Official Top-Up & Claude MAX 5x/20x iOS CDK Guide (¥136 / ¥786)](https://github.com/jsnjcm/claude-pro-china)
 
 <a id="repo-map"></a>
