@@ -1,7 +1,7 @@
 # YouTube Premium China Activation Guide: Monthly CDK at ¥62.00 — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=youtube-premium-china)
-> **Last Verified**: `2026-12-21` (`2026-12-21T07:30:00+08:00`)
+> **Last Verified**: `2026-12-21` (`2026-12-21T13:30:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`youtube-premium-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: YouTube Premium monthly CDK automatic-delivery guide for mainland China users covering ad-free playback, background play, offline downloads, YouTube Music Premium, anti-risk proxy checks, and refund boundaries. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
@@ -17,6 +17,8 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 # Expected stdout: ip=203.0.113.10 loc=US warp=off (never loc=HK or loc=CN)
 # Exit codes (../examples/check-proxy-exit.sh | .ps1): 0 = clean residential exit & warp=off; 1 = blocked loc or WARP active
 ```
+
+**Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
 
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
@@ -61,6 +63,8 @@ Google 对 **YouTube Premium** 会员地区归属与付款资料一致性校验�
 # 兑换 YouTube Premium CDK 前，先确认全局代理出口 IP 与国家地区是否固定
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 ```
+
+**输出与退出码解读（Output & Exit Codes）**：若 `loc` 为支持地区且 `warp=off`（[`examples/check-proxy-exit.sh`](../examples/check-proxy-exit.sh) / [`.ps1`](../examples/check-proxy-exit.ps1) 返回退出码 `0`），即可继续登录或使用；若返回 `loc=CN`/`HK`/`MO`/`RU` 或 `warp=on`（退出码 `1`），须先切换独享静态住宅 IP 并开启全局代理后复测。
 
 <a id="zh-compatibility"></a>
 ## YouTube Premium CDK 支持哪些设备端与兑换网络环境？兼容矩阵（Compatibility）
