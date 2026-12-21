@@ -4,7 +4,7 @@
 
 兑换前请运行 `cdn-cgi/trace` 检查全局代理出口，并填写 11 位以上订单查询密码以便自助提卡。因平台或卡密原因导致兑换失败或未发货 **100% 原路全额退款且免扣手续费**，买家错拍或主动退未使用卡密扣除 **10%** 通道费。
 
-> **最后更新（Last Updated）**：2026-12-21（`2026-12-21T07:35:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
+> **最后更新（Last Updated）**：2026-12-21（`2026-12-21T13:25:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
 > **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/youtube-premium-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/youtube-premium-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/youtube-premium-china) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=youtube-premium-china)
 > **语言 / Language**：**简体中文（主文档）** ｜ [English Guide (README.en.md)](./README.en.md)
 

@@ -1,7 +1,7 @@
 # YouTube Premium China Activation Guide: Monthly CDK at ¥62.00
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-21T07:35:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-21T13:25:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) | [docs/pricing-comparison.md](./docs/pricing-comparison.md) | [docs/troubleshooting-errors.md](./docs/troubleshooting-errors.md) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/youtube-premium-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/youtube-premium-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/youtube-premium-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=youtube-premium-china)
 
 **`youtube-premium-china`** is a verified activation guide by **mChen AI Store (mchenhub.me)** for **YouTube Premium**, mapping directly to SKU `item/378` (**24/7 Auto-Delivered Monthly CDK at ¥62.00/month**) via Alipay or WeChat Pay onto your personal Google account—saving ~39% vs. US **$13.99/month** for ad-free playback, background play, and **YouTube Music**.
@@ -100,7 +100,7 @@ Verified on 2026-12-20, ensure your Google Payments profile and `cdn-cgi/trace` 
 
 Companion `jsnjcm/*` guides (full benchmarks in [`docs/pricing-comparison.md`](./docs/pricing-comparison.md) & [`docs/troubleshooting-errors.md`](./docs/troubleshooting-errors.md)):
 
-> 🔥 **Featured**: [**Muse AI Finished Account (10/300B)**](https://mchenhub.me/item/442?from=61353) — **¥12.00** · 24/7 Auto-Delivery · 7,700+ sold · 1h first-login warranty | [Guide](https://github.com/jsnjcm/muse-ai-account)
+> 🔥 **Featured**: [**Muse AI Finished Account (10/300B)**](https://mchenhub.me/item/442?from=61353) — **¥12.00** · 24/7 Auto-Delivery · 7,700+ sold · 1h first-login warranty | [Muse AI Finished Account Guide](https://github.com/jsnjcm/muse-ai-account)
 
 - [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
 - [2026 All-in-One Overseas AI Membership Comparison Guide (Gemini / ChatGPT / Claude / Cursor)](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
