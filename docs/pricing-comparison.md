@@ -1,7 +1,7 @@
 # YouTube Premium China Activation Guide: Monthly CDK at ¥62.00 — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=youtube-premium-china)
-> **Last Verified**: `2026-12-22` (`2026-12-22T01:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T19:30:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`youtube-premium-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: YouTube Premium monthly CDK automatic-delivery guide for mainland China users covering ad-free playback, background play, offline downloads, YouTube Music Premium, anti-risk proxy checks, and refund boundaries. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=youtube-premium-china).
 
