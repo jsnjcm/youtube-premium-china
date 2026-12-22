@@ -1,7 +1,7 @@
 # YouTube Premium China Activation Guide: Monthly CDK at ¥62.00 — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=youtube-premium-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T02:00:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T07:30:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`youtube-premium-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: YouTube Premium monthly CDK automatic-delivery guide for mainland China users covering ad-free playback, background play, offline downloads, YouTube Music Premium, anti-risk proxy checks, and refund boundaries. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
