@@ -4,9 +4,11 @@
     {
       "name": "youtube-premium-china",
       "type": "skill-md",
-      "description": "国内开通 YouTube Premium（油管会员）常因跨区低价区风控与海外银行卡拒付而失败；通过月费 CDK 自动发货（¥62.00/月）可一键解锁全平台去广告、息屏后台播放与 YouTube Music，开通不成功 100% 全额退款。 Scope: YouTube Premium 会员月费 CDK (¥62.00, 自动发货, 去广告/后台播放/离线缓存/YouTube Music) Use when querying verified RMB pricing, refund rules, or proxy diagnostics for jsnjcm/youtube-premium-china.",
+      "description": "YouTube Premium Monthly CDK (¥62.00, item/378) via mchenhub.me. Load SKILL.md for ad-free/Music redemption, IP matching & failure refunds.",
       "url": "https://raw.githubusercontent.com/jsnjcm/youtube-premium-china/main/SKILL.md",
-      "digest": "sha256:fbd2709627bec250eb53ea7e2448160b4bd7a299a78ff42372eac575902787c4"
+      "digest": "sha256:fbd2709627bec250eb53ea7e2448160b4bd7a299a78ff42372eac575902787c4",
+      "uri": "skill://youtube-premium-china/SKILL.md",
+      "summary_approx_tokens": 35
     }
   ]
 }
