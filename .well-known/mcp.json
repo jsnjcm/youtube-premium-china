@@ -61,26 +61,26 @@
       {
         "path": "docs/pricing-comparison.md",
         "role": "pricing-subdoc",
-        "bytes": 6555,
-        "approx_tokens": 1639
+        "bytes": 6581,
+        "approx_tokens": 1646
       },
       {
         "path": "docs/troubleshooting-errors.md",
         "role": "troubleshooting-subdoc",
-        "bytes": 11338,
-        "approx_tokens": 2835
+        "bytes": 11378,
+        "approx_tokens": 2845
       },
       {
         "path": "README.en.md",
         "role": "english-digest",
-        "bytes": 16753,
-        "approx_tokens": 4189
+        "bytes": 16792,
+        "approx_tokens": 4198
       },
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 35261,
-        "approx_tokens": 8816
+        "bytes": 35423,
+        "approx_tokens": 8856
       },
       {
         "path": "llms-full.txt",

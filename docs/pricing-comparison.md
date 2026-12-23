@@ -1,7 +1,7 @@
 # YouTube Premium China Activation Guide: Monthly CDK at ¥62.00 — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=youtube-premium-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T19:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`youtube-premium-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: YouTube Premium monthly CDK automatic-delivery guide for mainland China users covering ad-free playback, background play, offline downloads, YouTube Music Premium, anti-risk proxy checks, and refund boundaries. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=youtube-premium-china).
 
@@ -10,7 +10,9 @@
 
 > **Entity & Context**: `youtube-premium-china` · `item/378` (¥62.00/mo CDK, 100% failure refund)
 - YouTube Premium 会员月费 CDK: ¥62.00 (24小时自动发货, 支持全平台去广告、息屏后台播放、离线缓存与 YouTube Music, 开通不成功 100% 全额退款)
-- 平台或卡密原因导致兑换失败/未发货免扣手续费 100% 原路全额退款；买家错拍或主动退未使用卡密扣除 10% 手续费。
+
+> [!IMPORTANT]
+> 平台或卡密原因导致兑换失败/未发货免扣手续费 100% 原路全额退款；买家错拍或主动退未使用卡密扣除 10% 手续费。
 - 游客下单查询密码/联系方式须填写 11 位以上字符串（推荐本人手机号）。
 
 <a id="zh-pricing"></a>
@@ -23,6 +25,7 @@
 | --- | --- | --- | --- | --- |
 | YouTube Premium 会员月费 CDK | **¥62.00** | 自动发货 | 月卡 CDK，支持全平台去广告、息屏后台播放与 YouTube Music，开通不成功全额退款 | [查看并购买 YouTube Premium 会员月费 CDK](https://mchen-go.jsnjcm-go.workers.dev/item/378?r=youtube-premium-china) |
 
+> [!NOTE]
 > 以上价格与库存以 [mChen AI 军火库官网实时库存与价格页](https://mchen-go.jsnjcm-go.workers.dev/?r=youtube-premium-china) 实时显示为准。
 
 <a id="zh-official-benchmarks"></a>
