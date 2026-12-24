@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/youtube-premium-china",
-  "server_version": "2026.12.23",
+  "server_version": "2026.12.24",
   "description": "Bilingual (zh-CN / en) redemption guide for YouTube Premium Monthly CDK (¥62.00, 24/7 auto-delivery) covering ad-free playback, YouTube Music Premium sync, avoiding 12-month family-group cooldowns, and 100% refunds on activation failure.",
   "url": "https://gitmcp.io/jsnjcm/youtube-premium-china",
   "transport": "http",
@@ -73,20 +73,20 @@
       {
         "path": "README.en.md",
         "role": "english-digest",
-        "bytes": 16792,
-        "approx_tokens": 4198
+        "bytes": 17039,
+        "approx_tokens": 4260
       },
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 35423,
-        "approx_tokens": 8856
+        "bytes": 35896,
+        "approx_tokens": 8974
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 38798,
-        "approx_tokens": 9700
+        "bytes": 39318,
+        "approx_tokens": 9830
       }
     ],
     "skills": {
